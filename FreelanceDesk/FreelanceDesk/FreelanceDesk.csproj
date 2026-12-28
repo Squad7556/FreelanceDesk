@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Настільний застосунок Windows Forms для керування фриланс-проєктами. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FreelanceDesk</RootNamespace>
+    <AssemblyName>FreelanceDesk</AssemblyName>
+    <ApplicationTitle>FreelanceDesk — Керування фриланс-проєктами</ApplicationTitle>
+    <LangVersion>12</LangVersion>
+  </PropertyGroup>
+</Project>
